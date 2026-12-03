@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Wishlist · SonnPrazz</title>
+<meta name="description" content="Your saved SonnPrazz pieces — made to shine with you.">
+<meta name="theme-color" content="#F8F3EA">
+<link rel="icon" type="image/jpeg" href="assets/logo-mark.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="announce">✦ &nbsp;Free shipping across India on orders above ₹999&nbsp; · &nbsp;New drop — The Rajwadi Edit&nbsp; ✦</div>
+
+<header id="header">
+  <div class="wrap nav-wrap">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+    </button>
+    <a class="brand" href="index.html" aria-label="SonnPrazz home">
+      <span class="wordmark grad-text">SonnPrazz</span>
+      <span class="brand-sub">Imitation Jewellery</span>
+    </a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="icon-btn" href="shop.html" aria-label="Search products">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      </a>
+      <a class="icon-btn" href="wishlist.html" aria-label="Wishlist">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.7-9.3-9.2C1.4 8 3.4 4.9 6.6 4.9c2 0 3.4 1.1 4.2 2.4h2.4c.8-1.3 2.2-2.4 4.2-2.4 3.2 0 5.2 3.1 3.9 6.4-1.8 4.5-9.3 9.2-9.3 9.2z"/></svg>
+        <span class="count" id="wishCount">0</span>
+      </a>
+      <a class="icon-btn" href="cart.html" aria-label="Shopping bag">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l1 12.5h-15L5.5 8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></svg>
+        <span class="count" id="bagCount">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a><span class="sep">✦</span><b>Wishlist</b></div>
+      <img class="seal" src="assets/logo-mark-clean.png" alt="" aria-hidden="true">
+      <span class="sec-eyebrow reveal">Saved sparkles</span>
+      <h1 class="reveal">Your wishlist</h1>
+      <p class="hero-tagline reveal">✦&nbsp; Made to shine with you &nbsp;✦</p>
+      <p class="lead reveal">The pieces you loved enough to keep close.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:16px">
+    <div class="wrap">
+      <div class="p-grid stagger" id="wishGrid"><!-- rendered --></div>
+      <div id="wishActions" style="display:none;text-align:center;margin-top:40px">
+        <button class="btn btn-gold" id="addAllWish">Move all to bag ✦</button>
+      </div>
+      <div class="empty-state" id="emptyWish" style="display:none">
+        <div class="big">♡</div>
+        <h3>No saved sparkles yet</h3>
+        <p>Tap the heart on any piece to keep it here for later.</p>
+        <a class="btn btn-gold" href="shop.html">Discover pieces</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div class="f-brand">
+        <span class="wordmark">SonnPrazz</span>
+        <p>Handcrafted imitation jewellery in rose gold, pearl &amp; crystal — designed with love in India, made to shine with you.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M14 8.5h2.5V5H14a4 4 0 0 0-4 4v2H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5H13.5V9a.5.5 0 0 1 .5-.5z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10.5 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <div class="f-links">
+          <a href="shop.html?cat=Necklaces">Necklaces</a>
+          <a href="shop.html?cat=Earrings">Earrings</a>
+          <a href="shop.html?cat=Jhumkas">Jhumkas</a>
+          <a href="shop.html?cat=Bangles">Bangles</a>
+          <a href="shop.html?cat=Bridal%20Sets">Bridal Sets</a>
+          <a href="shop.html">All Jewellery</a>
+        </div>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <div class="f-links">
+          <a href="about.html">Our Story</a>
+          <a href="about.html#craft">Craftsmanship</a>
+          <a href="index.html#reviews">Love Notes</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <div class="f-links">
+          <a href="contact.html#faq">FAQs</a>
+          <a href="contact.html">Shipping &amp; Returns</a>
+          <a href="contact.html">Bulk &amp; Wholesale</a>
+          <a href="mailto:hello@sonnprazz.com">hello@sonnprazz.com</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="year"></span> SonnPrazz · Vadodara, Gujarat · All rights reserved</span>
+      <span class="shine">Made to shine with you ✦</span>
+      <div class="pay"><span>UPI</span><span>Cards</span><span>Netbanking</span></div>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  function renderWish(){
+    const items = getWish().map(findP).filter(Boolean);
+    document.getElementById("wishGrid").innerHTML = items.map(productCard).join("");
+    document.getElementById("emptyWish").style.display = items.length ? "none" : "block";
+    document.getElementById("wishActions").style.display = items.length ? "block" : "none";
+    observeReveals();
+  }
+
+  document.getElementById("addAllWish").addEventListener("click", () => {
+    const c = getCart();
+    getWish().forEach(id => {
+      const l = c.find(i => i.id === id);
+      l ? l.qty = Math.min(9, l.qty + 1) : c.push({ id, qty: 1 });
+    });
+    saveCart(c);
+    renderBadges();
+    toast("✦ All wishlist pieces added to your shine bag");
+  });
+
+  /* re-render when a heart is toggled anywhere on this page */
+  document.addEventListener("sp:wish", () => setTimeout(renderWish, 120));
+
+  renderWish();
+</script>
+</body>
+</html>
